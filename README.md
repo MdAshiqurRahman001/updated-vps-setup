@@ -120,6 +120,9 @@ Generate SSH key:
 ```bash
 ssh-keygen -t rsa -b 4096 -C "your-email@example.com"
 ```
+```bash
+ssh-keygen -t rsa -b 4096 -C "github@smtech24.com"
+```
 
 Start SSH agent:
 
