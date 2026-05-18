@@ -48,6 +48,8 @@ sudo ufw allow 22/tcp
 sudo ufw allow 80/tcp
 sudo ufw allow 443/tcp
 sudo ufw allow 3000
+sudo systemctl start ssh
+sudo systemctl enable ssh
 ```
 
 Check firewall status:
